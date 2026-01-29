@@ -1,0 +1,995 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+
+body , html {
+  
+}
+html body nav {
+    background-color:rgba(221, 221, 36, 0.767);
+    flex-direction: row;
+    width: 100%;
+    height: 100px;
+   display: flex;
+   justify-content: space-evenly;
+   align-items: center;
+   position: fixed;
+ z-index: 5000;
+}
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    gap: 5px;
+    list-style: none;
+}
+ul a {
+    color:rgb(155, 149, 74);
+    text-decoration: none;
+}
+nav h1 {
+    font-size: 40px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.search-text::before {
+    content: "\1f50d";
+    margin-right: 8px;
+    font-size: 30px;
+}
+nav button {
+    width: 100px;
+    height: 40px;
+    font-size: 15px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: black;
+    border: none;
+    background-color:rgba(221, 221, 36, 0.055);
+}
+nav button:hover {
+    color:rgb(212, 205, 104);
+}
+
+
+
+
+
+
+nav a button {
+    background-color: rgba(221, 221, 36, 0.95);
+}
+
+nav a:hover {
+color: rgb(54, 53, 53);
+}
+
+
+
+nav .last-button {
+    width: 170px;
+    margin-left: 10px;
+    border: 3px solid black;
+}
+nav .last-button:hover {
+    background-color: black;
+    border: 3px solid black;
+}
+
+.seo {
+    width: 100%;
+    height: 650px;
+    background-color: rgb(236, 231, 120);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+.seo img {
+    width: 500px;
+    height: 350px;
+}
+
+.wrapper .static-text {
+    color: white;
+    font-size: 50px;
+    font-weight: 300;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.wrapper .dynamic-texts {
+    margin-left: 15px;
+    height: 90px;
+    overflow: hidden;
+}
+.dynamic-texts {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+#dynamic {
+    color: rgba(221, 221, 36, 0.95);
+    font-size: 45px;
+    font-weight: 500;
+    margin-left: 15px;
+    line-height: 80px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.cursor {
+    display: inline-block;
+    color: white;
+    font-size: 45px;
+    font-weight: 500;
+    margin-left: 5px;
+    opacity: 1;
+    animation: blink 0.8s steps(1) infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0; }
+}
+ End Patch {
+animation: slide 12s steps(3) infinite;
+}
+
+@keyframes slide {
+    100% {
+        top: -360px;
+    }
+}
+.dynamic-texts li span {
+    position: relative;
+    margin: 5px 0;
+    line-height: 80px;
+}
+
+.dynamic-texts li span::before{
+    content: "";
+    position: absolute;
+left: 0%;
+border-left: 2px solid white;
+animation: typing 2s steps(10) infinite alternate;
+}
+@keyframes typing {
+    80% , 100%{
+        left: 100%;
+        margin-left: 3px;
+
+    }
+}
+      
+
+        #dynamic {
+            color: rgba(221, 221, 36, 0.95);
+            font-size: 45px;
+            font-weight: 500;
+            margin-left: 15px;
+            line-height: 80px;
+            display: inline-block;
+            vertical-align: middle;
+        }
+
+        .cursor {
+            display: inline-block;
+            color: white;
+            font-size: 45px;
+            font-weight: 500;
+            margin-left: 5px;
+            opacity: 1;
+            animation: blink 0.8s steps(1) infinite;
+        }
+
+ @keyframes blink {
+            50% { opacity: 0; }
+        }
+
+ .short-line {
+    width: 100px;
+    margin: 10px auto 0 auto;
+    border: none;
+    border-top: 3px solid rgb(236, 231, 120);
+    margin-bottom: 20px;
+    
+}
+
+
+ h2 {
+    text-align: center;
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 100px;
+    margin-bottom: 20px;
+}
+
+.elements  {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 70px;
+
+}
+.elements em {
+    width: 200px;
+    display: block;
+    font-size: 20px;
+    color: rgb(75, 74, 74);
+    text-align: center;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.elements img {
+    width: 100px;
+ justify-content: center;
+ align-items: center;
+}
+.elements h3 {
+    text-align: center;
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgba(207, 207, 27, 0.767);
+}
+.first-element img , .second-element img , .thrid-element img {
+    margin: 0 auto;
+ width: 100px;
+ margin-bottom: 20px;
+ margin-left: 50px;
+ flex-direction: row;
+ justify-content: space-around;
+ align-items: center;
+
+}
+.about {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    flex-wrap: wrap;
+}
+
+.about p {
+    font-size: 50px;
+    width: 650px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.about span {
+    width: 600px;
+    display: block;
+    color: rgb(54, 53, 53);
+    font-size: 22px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.about .short-line {
+    width: 200px;
+    margin: 10px 0 auto;
+    border: none;
+    border-top: 3px solid rgb(236, 231, 120);
+    margin-bottom: 20px;
+}
+
+.about button {
+    margin-top: 40px;
+    width: 120px;
+    height: 40px;
+    font-size: 15px;
+    color: rgb(155, 149, 74);
+    border: 1px solid rgb(212, 205, 104);
+    background-color: white;
+}
+.about button:hover {
+    color: white;
+    background-color: rgb(212, 205, 104);
+}
+
+.photo-container {
+    position: relative;
+    overflow: hidden;
+    margin: 5px 0;
+}
+
+.photo-container img,
+.images img {
+   width: 100%;
+   height: 100%;
+    object-fit: cover;
+}
+
+.overlay {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(20, 19, 19, 0.719);
+    color: white;
+    display: flex;
+   flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: top 0.5s ease;
+    text-align: center;
+}
+
+.overlay h3 {
+    color:white;
+    margin-bottom: 10px;
+    font-size: 22px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.overlay h5 {
+    color: rgb(155, 149, 74);
+    font-size: 19px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.photo-container:hover .overlay {
+    top: 0;
+}
+.case .images {
+    display: grid;
+    grid-template-columns: repeat(3, 300px);
+    grid-template-rows: repeat(2, 300px);
+    justify-content: center;
+    column-gap: 90px;
+    margin-top: 50px;
+}
+.cards {
+    display: flex;
+    margin-top: 100px;
+    justify-content: center;
+    gap: 30px;
+}
+.cards ul {
+    display: block;
+    font-size: 18px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    position: inherit;
+  z-index: 100;
+  list-style-type: none;
+  padding-left: 0;
+} 
+.cards ul li{
+    padding-bottom: 20px;
+    background-color: white;
+    padding-top: 10px;
+
+}
+.cards ul li::before {
+     content: "";
+ margin-right: 10px;
+ color: green;
+ font-weight: bo;
+}
+.times {
+    color: rgb(75, 74, 74);
+}
+
+.card1  , .card2 , .card3 {
+    border: 2px solid ;
+    width: 350px;
+    height: 630px;
+   z-index: 1;
+}
+.card1 {
+    position: relative;
+}
+.card1::before {
+    content: "";
+     position: absolute;
+     width: 220px;
+     height: 220px;
+     background: #fff;
+     border-radius: 50%;
+     right: -18px;
+     top: 140px;
+}
+
+.card1::after{
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    background: #fff;
+    border-radius: 50%;
+    left:-10px;
+    bottom: 220px;
+}
+
+.card2::before {
+    content: "";
+     position: absolute;
+     width: 220px;
+     height: 220px;
+     background: #fff;
+     border-radius: 50%;
+     right: -18px;
+     top: 140px;
+}
+
+.card2::after{
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    background: #fff;
+    border-radius: 50%;
+    left:-10px;
+    bottom: 220px;
+}
+
+.card2 {
+    border: 2px solid rgb(212, 205, 104);
+    background-color: rgb(236, 231, 120);
+    position: relative;
+}
+
+.card3 {
+    border: 2px solid rgb(112, 112, 197);
+    background-color: rgb(112, 112, 197);
+    position: relative;
+}
+.card3::before {
+    content: "";
+     position: absolute;
+     width: 220px;
+     height: 220px;
+     background: #fff;
+     border-radius: 50%;
+     right: -18px;
+     top: 140px;
+}
+
+.card3::after{
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    background: #fff;
+    border-radius: 50%;
+    left:-10px;
+    bottom: 220px;
+}
+
+
+.card1 h3 , .card2 h3 , .card3 h3 {
+text-align: center;
+font-size: 30px;
+margin-top: 30px;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+color: white;
+}
+.card1 h4 , .card2 h4, .card3 h4 {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  
+   
+}
+.card1 h5 , .card2 h5 , .card3 h5 {
+    font-size: 15px;
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 20px;
+      color: rgb(54, 53, 53);
+}
+.cards .circle {
+     border: 5px solid rgba(128, 128, 128, 0.205);
+     border-radius: 50%;
+     width: 150px;
+     margin: 40px auto;
+     background-color: white;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+}
+.cards button {
+    width: 120px;
+    height: 40px;
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(54, 53, 53);
+    background-color: white;
+    margin: 0 auto;
+   transform: translate(90%, 50%);
+ 
+}
+.card1 {
+    border: 2px solid rgb(63, 167, 63);
+    background-color: rgb(63, 167, 63);
+}
+.card1:hover .circle {
+    background-color: rgb(45, 122, 45);
+    color: white;
+}
+.card1:hover button {
+    background-color: rgb(45, 122, 45);
+    color: white;
+}
+.card3:hover .circle {
+    background-color:rgb(85, 85, 182);
+    color: white;
+}
+.card3:hover button {
+    background-color:rgb(85, 85, 182);
+    color: white;
+}
+.card2:hover .circle {
+    background-color: rgb(212, 205, 104);  color: white;
+}
+.card2:hover button {
+    background-color:rgb(212, 205, 104);
+  
+}
+.card1 button {
+    border: 2px solid rgb(63, 167, 63);
+}
+.card1 .both {
+    background-color: rgb(63, 167, 63);
+    margin-top: 0px;
+}
+.card2 button {
+    border: 2px solid rgb(212, 205, 104);
+}
+.card3 button {
+    border: 2px solid rgb(112, 112, 197);
+}
+
+.team span  {
+    display: block;
+   text-align: center;
+    color: rgb(54, 53, 53);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 18px;
+}
+
+.members {
+    margin-top: 100px;
+    margin-bottom: 200px;
+    display: grid;
+    grid-template-columns: repeat(3, 350px);
+    grid-template-rows: repeat(2, 350px);
+    gap: 30px;
+    row-gap: 150px;
+    justify-content: center;
+}
+.members img {
+width: 350px;
+}
+.member1 p , .member2 p , .member3 p, .member4 p, .member5 p , .member6 p {
+text-align: center;
+font-size: 18px;
+color: rgb(54, 53, 53);
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.member1 h6 , .member2 h6 , .member3 h6 , .member4 h6 , .member5 h6 , .member6 h6 {
+font-size: 35px;
+text-align: center;
+margin-top: 20px;
+margin-bottom: 20px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.member1 , .member2 ,.member3 , .member4, .member5, .member6 {
+    height: 450px;
+    border-radius: 2px;
+}
+.member1:hover h6 {
+    color: rgb(155, 149, 74);
+}
+.member1:hover {
+    box-shadow: 5px 20px 50px rgb(75, 74, 74);
+    border-radius: 5px;
+}
+
+.member2:hover h6 {
+    color: rgb(155, 149, 74);
+}
+.member2:hover {
+    box-shadow: 5px 20px 50px rgb(75, 74, 74);
+    border-radius: 5px;
+}
+.member3:hover h6 {
+    color: rgb(155, 149, 74);
+}
+.member3:hover {
+    box-shadow: 5px 20px 50px rgb(75, 74, 74);
+    border-radius: 5px;
+}
+.member4:hover h6 {
+    color: rgb(155, 149, 74);
+}
+.member4:hover {
+    box-shadow: 5px 20px 50px rgb(75, 74, 74);
+    border-radius: 5px;
+}
+.member5:hover h6 {
+    color: rgb(155, 149, 74);
+}
+.member5:hover {
+    box-shadow: 5px 20px 50px rgb(75, 74, 74);
+    border-radius: 5px;
+}
+.member6:hover h6 {
+    color: rgb(155, 149, 74);
+}
+.member6:hover {
+    box-shadow: 5px 20px 50px rgb(75, 74, 74);
+    border-radius: 5px;
+}
+.line {
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 100px;
+    animation: line 4s linear ease-in-out infinite alternate;
+}
+
+
+.clouds {
+    display: flex;
+    margin-top: 200px;
+    justify-content: space-evenly;
+}
+.clouds .lorem p {
+    position: relative;
+    z-index: 100;
+   text-align: center ;
+ padding-top: 50px;
+ padding-left: 80px;
+ font-size: 18px;
+ line-height: 30px;
+ width: 250px;
+ color: white;
+ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.clouds span {
+    font-size: 140px;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+}
+.clouds aside {
+color: rgb(177, 169, 67);
+font-size: 22px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.cloud1 aside {
+    text-align: center;
+}
+
+.cloud1 div:nth-of-type(1) , .cloud2 div:nth-of-type(1) , .cloud3 div:nth-of-type(1) {
+width: 200px;
+height: 200px;
+text-align: center;
+border-radius: 50%;
+  margin-left: 70px;
+  margin-top: -70px;
+  position: absolute;
+}
+.cloud1 div:nth-of-type(2) , .cloud2 div:nth-of-type(2) , .cloud3 div:nth-of-type(2) {
+    width: 330px;
+    height: 200px;
+    text-align: center;
+    border-radius: 45%;
+}
+.cloud1 div:nth-of-type(1) { 
+     background-color:rgb(236, 231, 120);
+}
+.cloud1 div:nth-of-type(2){
+    background-color:rgb(236, 231, 120);
+}
+.cloud2 div:nth-of-type(1) { 
+     background-color: rgb(112, 112, 197);
+}
+.cloud2 div:nth-of-type(2){
+    background-color: rgb(112, 112, 197);
+}
+
+.cloud3 div:nth-of-type(1) { 
+     background-color:rgb(63, 167, 63);
+}
+.cloud3 div:nth-of-type(2){
+    background-color:rgb(63, 167, 63);
+}
+.form {
+    display: grid;
+    margin-top: 50px;
+    grid-template-columns: repeat(2, 350px);
+    grid-template-rows: repeat(4,60px);
+    justify-content: center;
+    gap: 50px;
+}
+.form input {
+    border: 2px solid rgb(75, 74, 74);
+}
+.form input::placeholder {
+margin-left: 20%;
+color: rgb(75, 74, 74);
+font-size: 15px;
+
+}
+.form textarea {
+    border: 2px solid rgb(75, 74, 74);
+    width: 740px;
+    height: 100px;
+    margin-bottom: 40px;
+}
+.form textarea::placeholder {
+ font-size: 15px;
+ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.form button {
+    grid-column:  1 / 2;
+    grid-row: 4;
+    width: 740px;
+    background-color: white;
+    border: 2px solid rgb(236, 231, 120);
+    color: rgb(212, 205, 104);
+    font-size: 25px;
+}
+.form button:hover {
+    color: white;
+    background-color: rgb(236, 231, 120);
+}
+.final p {
+    margin-top: 50px;
+    text-align: center;
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(212, 205, 104);
+}
+
+.info {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 100px;
+    background-color: rgb(243, 242, 242);
+    height: 250px;
+} 
+.info p {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 36px;
+    padding-bottom: 20px;
+}
+.info span {
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(75, 74, 74);
+}
+.info button {
+    font-size:20px ;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 150px;
+    height: 50px;
+    color: rgb(236, 231, 120);
+    border: 2px solid rgb(212, 205, 104);
+    background-color: rgb(243, 242, 242);
+    border-radius: 5px;
+}
+.info button:hover {
+    background-color: rgb(212, 205, 104);
+    color: white;
+}
+.logo {
+    display: flex;
+    height: 150px;
+    justify-content: space-around;
+    align-items: center;
+}
+.logo p {
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+} 
+.fab  {
+    color: rgb(177, 169, 67);
+   padding-left: 20px;
+   text-decoration: none;
+   outline: none !important;
+   border: none !important;
+}
+
+.logo .fab {
+   font-size: 30px;
+   color: rgb(75, 74, 74);
+   text-decoration: none !important;
+}
+#bacToTop {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    z-index: 1000;
+    
+}
+
+#bacToTop.show {
+    display: flex;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+
+
+
+
+
+
+@media (max-width:460px) {
+    h2 {
+        font-size: 30px;
+    }
+.seo {
+    flex-wrap: wrap;
+    width: 100%;
+    
+}
+.seo img {
+    width: 300px;
+    height: 300px;
+   
+}
+nav {
+    flex-wrap: wrap;
+    height: auto !important;
+    display: flex;
+    justify-content: flex-start;
+    position: fixed;
+}
+nav ul  {
+    flex-wrap: wrap;
+    width: 400px;
+justify-content: flex-start;
+align-items: flex-start;
+    
+}
+nav h1 {
+  margin-bottom: 20px;
+    font-size: 35px;
+}
+
+.seo {
+    padding-top: 150px;
+}
+.elements {
+   flex-wrap: wrap;
+   padding-bottom: 60px;
+   gap: 60px;
+   flex-direction: column;
+   align-items: center;
+}
+.first-element , .second-element2 , .thrid-element3 {
+    width: 300px;
+    flex-wrap: wrap;
+    margin: auto;
+    justify-content: center;
+}
+.first-element em, .second-element2 em, .thrid-element3 em {
+    text-align: center;
+}
+.first-element {
+    margin-right: 30px;
+}
+.first-element h3{
+    text-align: center;
+    margin-right: 90px;
+}
+.about{
+    margin-bottom: 50px;
+}
+.about p{
+    width: 350px;
+    font-size: 35px;
+    text-align: center;
+}
+.about span {
+    width: 400px;
+}
+.about .part1 {
+    margin-bottom: 60px;
+}
+.about img {
+    width: 400px;
+}
+.case .images{
+  grid-template-columns: repeat(1, 300px);
+  grid-template-rows: repeat(6,300px);
+      justify-content: center;
+   align-items: center;
+}
+.cards {
+    flex-wrap: wrap;
+}
+.card1 , .card2 , .card3 {
+    flex-wrap: wrap;
+    width: 330px;
+}
+
+.team .members {
+    grid-template-columns: repeat(1, 350px);
+  grid-template-rows: repeat(6,350px);
+      justify-content: center;
+   align-items: center;
+}
+
+.clouds {
+    flex-wrap: wrap;
+    gap: 170px;
+    
+}
+.test {
+    margin-bottom: 100px;
+}
+
+.final .form {
+    margin-top: 50px;
+    grid-template-columns: repeat(1, 200px);
+  grid-template-rows: repeat(6,10px);
+      justify-content: center;
+   align-items: center; 
+   column-gap: -100px;
+   
+}
+.form button{
+    width: 200px;
+    height: 30px;
+    font-size: 20px;
+    grid-row: 6;
+}
+.form textarea {
+    width: 200px;
+}
+.form input:nth-of-type(5){
+    grid-row: 4;
+}
+.info {
+    flex-wrap: wrap;
+    display: block;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 450px;
+    padding: 30px;
+}
+.info button {
+   width: 120px;
+   height: 40px;
+   margin-top: 30px;
+}
+.info p {
+    font-size: 25px;
+    padding: 30px;
+}
+
+.logo {
+    margin-top: 50px;
+    flex-wrap: wrap;
+    text-align: center;
+    display: block;
+}
+.logo .fab {
+  font-size: 20px;
+   color: rgb(75, 74, 74);
+   text-decoration: none !important;
+}
+}
